@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">SM Abu Taher Asif&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 589, Total PRs: 1686, Total Issues: 97, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 591, Total PRs: 1688, Total Issues: 97, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 100.52596642721383;
+        stroke-dashoffset: 100.48072109043774;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >589</text>
+      >591</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
